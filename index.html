@@ -1177,7 +1177,7 @@ var GAME2 = (function () {
     for (j = 0; j < bm.length; j++) {
       var cyl = bm[j].querySelector('a-cylinder');
       var act = parseInt(bm[j].getAttribute('data-mode'), 10) === m;
-      if (cyl) cyl.setAttribute('color', act ? '#44ff66' : '#4a6a8a');
+      if (cyl) cyl.setAttribute('color', act ? '#44ff66' : '#8a3ffc');
     }
     setTxt('#list-title', TITLES[m] || '');
     if (m === 0) {
@@ -5910,43 +5910,43 @@ if (!AFRAME.components.grabbable) {
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="CHOISIR UN JEU  (laser + gâchette)" position="0 0.33 0.01" align="center" color="#ffe14a" width="1.1" material="shader: flat"></a-text>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="Version 7.3 du 16/12" position="1.0 -0.35 0.01" align="center" color="#7f93a6" width="0.45" material="shader: flat"></a-text>
     <a-entity class="btn3d" data-mode="1" position="-0.9 0.18 0.03" rotation="90 0 0">
-      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#4a6a8a"></a-cylinder>
+      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#8a3ffc"></a-cylinder>
     </a-entity>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="1. CONSTRUIRE" position="-0.9 0.06 0.01" align="center" color="#ffffff" width="0.7" material="shader: flat"></a-text>
     <a-entity class="btn3d" data-mode="2" position="-0.45 0.18 0.03" rotation="90 0 0">
-      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#4a6a8a"></a-cylinder>
+      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#8a3ffc"></a-cylinder>
     </a-entity>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="2. RETROUVER" position="-0.45 0.06 0.01" align="center" color="#ffffff" width="0.7" material="shader: flat"></a-text>
     <a-entity class="btn3d" data-mode="3" position="0.0 0.18 0.03" rotation="90 0 0">
-      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#4a6a8a"></a-cylinder>
+      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#8a3ffc"></a-cylinder>
     </a-entity>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="3. DENSITÉ" position="0.0 0.06 0.01" align="center" color="#ffffff" width="0.7" material="shader: flat"></a-text>
     <a-entity class="btn3d" data-mode="4" position="0.45 0.18 0.03" rotation="90 0 0">
-      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#4a6a8a"></a-cylinder>
+      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#8a3ffc"></a-cylinder>
     </a-entity>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="4. EXPLORER" position="0.45 0.06 0.01" align="center" color="#ffffff" width="0.7" material="shader: flat"></a-text>
     <a-entity class="btn3d" data-mode="5" position="0.9 0.18 0.03" rotation="90 0 0">
-      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#4a6a8a"></a-cylinder>
+      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#8a3ffc"></a-cylinder>
     </a-entity>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="5. QCM" position="0.9 0.06 0.01" align="center" color="#ffffff" width="0.7" material="shader: flat"></a-text>
     <a-entity class="btn3d" data-mode="6" position="-0.9 -0.08 0.03" rotation="90 0 0">
-      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#4a6a8a"></a-cylinder>
+      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#8a3ffc"></a-cylinder>
     </a-entity>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="6. LIAISONS" position="-0.9 -0.2 0.01" align="center" color="#ffffff" width="0.7" material="shader: flat"></a-text>
     <a-entity class="btn3d" data-mode="7" position="-0.45 -0.08 0.03" rotation="90 0 0">
-      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#4a6a8a"></a-cylinder>
+      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#8a3ffc"></a-cylinder>
     </a-entity>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="7. FORMES" position="-0.45 -0.2 0.01" align="center" color="#ffffff" width="0.7" material="shader: flat"></a-text>
     <a-entity class="btn3d" data-mode="8" position="0.0 -0.08 0.03" rotation="90 0 0">
-      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#4a6a8a"></a-cylinder>
+      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#8a3ffc"></a-cylinder>
     </a-entity>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="8. LIAISONS H" position="0.0 -0.2 0.01" align="center" color="#ffffff" width="0.7" material="shader: flat"></a-text>
     <a-entity class="btn3d" data-mode="9" position="0.45 -0.08 0.03" rotation="90 0 0">
-      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#4a6a8a"></a-cylinder>
+      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#8a3ffc"></a-cylinder>
     </a-entity>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="9. RÉACTION" position="0.45 -0.2 0.01" align="center" color="#ffffff" width="0.7" material="shader: flat"></a-text>
     <a-entity class="btn3d" data-mode="10" position="0.9 -0.08 0.03" rotation="90 0 0">
-      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#4a6a8a"></a-cylinder>
+      <a-cylinder class="btn-hit ray-target" radius="0.07" height="0.04" color="#8a3ffc"></a-cylinder>
     </a-entity>
     <a-text font="fonts/roboto-msdf.json" font-image="fonts/roboto-msdf.png" shader="msdf" negate="false" value="10. CHIRALITÉ" position="0.9 -0.2 0.01" align="center" color="#ffffff" width="0.7" material="shader: flat"></a-text>
   </a-entity>
