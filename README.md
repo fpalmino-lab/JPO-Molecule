@@ -177,3 +177,7 @@ Pour rester compatible avec le Quest 3, le code suit quatre règles, rappelées 
 Le champ facultatif `o` ajoute un objet 3D à observer, par exemple `o: { t: 'mol', n: 'Eau' }`.
 
 **Changer les métaux du jeu 3** : modifier le tableau `METAUX`, en gardant cinq métaux rangés par densité croissante.
+
+<br>
+
+<sub>Palmino F. · IUT NFC Dpt Mesures Physiques</sub>
